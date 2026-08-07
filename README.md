@@ -33,8 +33,8 @@ PL-200
 
 PL-400
 
-Featured Projects
-Project	Description	Status
+Featured Projects | Project	Description	Status
+
 Device Inventory	Track company assets using SharePoint and Power Apps	🚧 In Progress
 
 Employee Onboarding	Automated onboarding workflow using Power Automate	📅 Planned
