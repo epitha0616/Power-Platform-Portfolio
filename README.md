@@ -28,14 +28,21 @@ Certifications
 Future Goals
 
 PL-500
+
 PL-200
+
 PL-400
+
 Featured Projects
 Project	Description	Status
 Device Inventory	Track company assets using SharePoint and Power Apps	🚧 In Progress
+
 Employee Onboarding	Automated onboarding workflow using Power Automate	📅 Planned
+
 Help Desk Dashboard	Ticket metrics dashboard with Power BI	📅 Planned
+
 Approval Workflow	Multi-stage approval solution	📅 Planned
+
 What You'll Find
 
 Each project includes:
